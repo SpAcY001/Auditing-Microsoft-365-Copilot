@@ -1,0 +1,35 @@
+initial report instructions:
+the template present in the report folder, That is the format you need for the Initial report and the Final report.
+
+for now the asssignment is for initial report.
+
+Initial report must contain Project title, Project team members (max 2), affiliations of team members (like email, department, specialization etc).
+
+student details:
+Ritwik Reddy Konuganti (SJSU ID: 019151535)
+Naga Vijay Pavan Singampalli (SJSU ID: 019151743)
+
+There needs to be an Abstract running to around 1.5 to 2 pages. There needs to be a Reference list. The reference list must be cited in Abstract. You can have a max of 10 papers in the Reference list.
+
+In the final report, you must have the Introduction section right after the Abstract. The Intro section in the final report will cite the Ref papers.
+
+As of now, just have your Abstract in the Initial report which will cite the Ref papers. The Ref papers list will grow until you produce the Final report.
+
+for this assignment: Include a minimum of 5 Reference papers/books.
+
+official assignment instructions provided in canvas:
+Dear Students, 
+
+Your initial report is due on Sep 30, 2026 before 11.59 pm. Use the IEEE single column template posted in Week 3 as the model. 
+
+If you are looking for Rubrics for the initial report, it is here:  Post an Abstract (minimum 2 pages) which contains the following: 
+Background / Motivation: State the broad problem, why it matters, and what is currently known or missing in the field.
+Problem Statement / Purpose: Define the specific objective or the exact question your project aims to answer.
+Methods / Approach: Explain how you will do the work, including your materials, study design, or tools to be used.
+Results / Findings: Expected results in the project with your primary data, expected core discoveries, or outcomes with specific metrics if possible.
+Conclusion / Implications: State the main takeaway and what your results will mean for the bigger picture. 
+Also include References. There should be citations from the Abstract to the Reference papers.
+
+Thanks
+
+Dr Bhaskar
