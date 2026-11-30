@@ -1,3 +1,7 @@
 .DS_Store
 __pycache__/
 *.pyc
+# Dev-split outputs are a pipeline check, not results
+probe/results/dev_*
+probe/results/summary_dev.json
+probe/results/*.log
