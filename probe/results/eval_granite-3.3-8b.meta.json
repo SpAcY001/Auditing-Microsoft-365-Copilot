@@ -1,0 +1,20 @@
+{
+  "model": "granite-3.3-8b",
+  "split": "eval",
+  "split_config": {
+    "n": 40,
+    "seed": 2026,
+    "use": 40
+  },
+  "top_k": 5,
+  "max_new_tokens": 256,
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "batch": 32,
+  "jobs": 1560,
+  "prompts_sha256": "40d5deb7e4f614d2555917f1475e04cbc8e9047c2602673baebeb9ab9aa5fcb1",
+  "torch": "2.6.0+cu126",
+  "transformers": "4.57.1",
+  "gpu": "NVIDIA H100 NVL",
+  "seconds": 266.9
+}
