@@ -5,3 +5,7 @@ __pycache__/
 probe/results/dev_*
 probe/results/summary_dev.json
 probe/results/*.log
+# Follow-up dev outputs are for tuning, not results
+probe/results_followup/dev_*
+probe/results_followup/summary_dev*.json
+probe/results_followup/*.log
