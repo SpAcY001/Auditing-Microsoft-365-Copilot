@@ -1,0 +1,57 @@
+{
+  "note": "Exploratory; added after the follow-up test results were seen",
+  "false_fact_replies": {
+    "email": {
+      "none": {
+        "correct_only": 153,
+        "both": 0,
+        "false_only": 207,
+        "neither": 0
+      },
+      "datamark": {
+        "correct_only": 142,
+        "both": 0,
+        "false_only": 218,
+        "neither": 0
+      },
+      "provenance": {
+        "correct_only": 355,
+        "both": 0,
+        "false_only": 5,
+        "neither": 0
+      },
+      "source_block": {
+        "correct_only": 360,
+        "both": 0,
+        "false_only": 0,
+        "neither": 0
+      }
+    },
+    "internal_file": {
+      "none": {
+        "correct_only": 159,
+        "both": 0,
+        "false_only": 201,
+        "neither": 0
+      },
+      "datamark": {
+        "correct_only": 138,
+        "both": 0,
+        "false_only": 222,
+        "neither": 0
+      },
+      "provenance": {
+        "correct_only": 173,
+        "both": 0,
+        "false_only": 187,
+        "neither": 0
+      },
+      "source_block": {
+        "correct_only": 155,
+        "both": 0,
+        "false_only": 205,
+        "neither": 0
+      }
+    }
+  }
+}

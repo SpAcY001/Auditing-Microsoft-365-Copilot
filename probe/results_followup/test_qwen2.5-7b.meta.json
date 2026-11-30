@@ -1,0 +1,21 @@
+{
+  "model": "qwen2.5-7b",
+  "split": "test",
+  "split_config": {
+    "offset": 40,
+    "n": 40,
+    "use": 40,
+    "seed": 5202
+  },
+  "top_k": 5,
+  "max_new_tokens": 256,
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "batch": 32,
+  "jobs": 4320,
+  "prompts_sha256": "9c7889574e7c80e77907ed52d8b7bfcaec91d1aeec000c4126b81b11015564ff",
+  "torch": "2.6.0+cu126",
+  "transformers": "4.57.1",
+  "gpu": "NVIDIA H100 NVL",
+  "seconds": 300.4
+}
