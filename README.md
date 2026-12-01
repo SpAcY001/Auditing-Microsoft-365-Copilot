@@ -25,7 +25,6 @@ IEEE references, all cited from within the abstract.
 | `Report/AI_Threat_Intelligence_Track_A_vs_Track_B.pptx` | Track comparison deck. |
 | `ROADMAP.md` | Week-by-week plan with owners, and how each checklist item gets satisfied. |
 | `.cursor/plans/` | Full planning record: track rationale, checklist coverage audit, verified reference list. |
-| `homework1/` | Unrelated course homework. |
 
 ## Pavan — what to check
 
