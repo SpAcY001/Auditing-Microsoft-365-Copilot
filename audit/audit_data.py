@@ -1,8 +1,6 @@
 """Single source for the audit's scales, risks, evidence and gaps.
 
-tools/build_figures.py and tools/build_final_report.py both read this file, so
-a score cannot differ between a table, a figure and the text. Keys in square
-brackets, such as [privacy], name entries in REFERENCES in the report builder.
+Keys in square brackets, such as [privacy], are short names for the sources.
 
 Labels used for claims about the product:
   Fact        independently checkable or peer-reviewed

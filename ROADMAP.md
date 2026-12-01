@@ -3,6 +3,24 @@
 Working document. Not part of any graded submission. Tracks how each Track A
 checklist item gets satisfied between now and the Final Report.
 
+## Corrections to the original plan
+
+The rest of this file is the original plan. These points have changed:
+
+- **Application card:** Microsoft now publishes one. The documentation gap is that
+  it gives no evaluation results, sample sizes, pass thresholds or red-team scope.
+- **Models:** Copilot now lists Anthropic and OpenAI models as well as Azure
+  OpenAI. Anthropic models are outside the EU Data Boundary.
+- **Adversary:** path 2 needs a curious insider or a stolen account. The outside
+  attacker described below applies to path 1.
+- **Probe:** it ran on a university H100 GPU with Transformers instead of Ollama.
+  It used Qwen2.5-7B, Phi-4-mini and Granite-3.3-8B, and added datamarking as a
+  second defense.
+- **Follow-up study:** a second study, not in the original plan, tested a
+  source-aware prompt, rules outside the model, and wrongly labeled files.
+- **Risk register:** it still has six entries. Grounded misinformation is now one
+  of them.
+
 ## Track decision
 
 **Track A — Governance Audit and Threat Mapping.** Target system: **Microsoft 365 Copilot.**
